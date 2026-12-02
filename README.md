@@ -1,6 +1,9 @@
 # Small Business AI Assistant
 
 The Little Bakery and Cedar & Cloth are fictional storefronts that use the same embedded customer assistant. The assistant reads tenant-specific catalogue, FAQ and policy data. Mock mode is the default and needs no API key.
+<img width="1707" height="838" alt="Screenshot 2026-12-02 104703" src="https://github.com/user-attachments/assets/de3a4ccb-647d-4631-95e8-aad23c6aa879" />
+<img width="1801" height="852" alt="Screenshot 2026-12-02 104815" src="https://github.com/user-attachments/assets/741c90f2-9e4f-4e32-905d-cfdf85932fa9" />
+<img width="1785" height="840" alt="Screenshot 2026-12-02 104741" src="https://github.com/user-attachments/assets/0c3e50c1-a4e0-4042-ae03-60a1ad84948b" />
 
 ## Quick start from Ubuntu
 
@@ -84,6 +87,8 @@ The widget uses an anonymous token, sent in an authorization header and kept in 
 In your existing `.env`, set `AI_MODE=openai` and `OPENAI_API_KEY`. Use a funded key you already control. `OPENAI_CHAT_MODEL` and `OPENAI_EMBEDDING_MODEL` choose the models. Restart with `docker compose up --build --force-recreate` so setup re-embeds knowledge with the selected model. The OpenAI client receives recent user text and tenant-scoped tool evidence. Keys stay in API and setup containers.
 
 ## Test and evaluate
+<img width="1481" height="336" alt="Screenshot 2026-12-02 103504" src="https://github.com/user-attachments/assets/5e9717df-eb60-4509-8d44-acbd9321a4ab" />
+<img width="1511" height="355" alt="Screenshot 2026-12-02 112842" src="https://github.com/user-attachments/assets/f142fb1b-83ef-4e5e-8318-12e975806bbc" />
 
 Run the deterministic unit and database integration tests with the mock stack active. The browser and live evaluation commands also require Node.js with npm and Python on the host.
 
