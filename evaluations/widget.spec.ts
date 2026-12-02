@@ -1,0 +1,41 @@
+import { expect, test } from '@playwright/test'
+
+test('bakery recommendations and contextual follow-up', async ({ page }) => {
+  await page.goto('http://localhost:5173/')
+  const frame = page.frameLocator('iframe[title="Customer support assistant"]')
+  await expect(page.getByRole('heading', { name: 'Chocolate Layer Cake' })).toBeVisible()
+  await frame.getByRole('button', { name: 'Chat with us' }).click()
+  await expect(frame.getByText('AI assistant · The Little Bakery')).toBeVisible()
+  await frame.getByRole('button', { name: 'I need a cake for 15 people under $80.' }).click()
+  await expect(frame.getByRole('link', { name: 'Chocolate Layer Cake' })).toBeVisible()
+  await expect(frame.getByRole('link', { name: 'Vanilla Mini Cake' })).toHaveCount(0)
+  await frame.getByRole('textbox', { name: 'Message' }).fill('Does the chocolate one contain peanuts?')
+  await frame.getByRole('textbox', { name: 'Message' }).press('Enter')
+  await expect(frame.getByText(/Cross-contact: unknown/)).toBeVisible()
+  await page.reload()
+  await frame.getByRole('button', { name: 'Chat with us' }).click()
+  await expect(frame.getByText(/Cross-contact: unknown/)).toBeVisible()
+})
+
+test('same widget serves branded clothing site on mobile and supports keyboard', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 667 })
+  await page.goto('http://localhost:5174/')
+  const frame = page.frameLocator('iframe[title="Customer support assistant"]')
+  const launcher = frame.getByRole('button', { name: 'Chat with us' })
+  await expect(launcher).toBeEnabled()
+  await launcher.press('Enter')
+  await expect(frame.getByText('AI assistant · Cedar & Cloth')).toBeVisible()
+  await expect(frame.getByRole('textbox', { name: 'Message' })).toBeFocused()
+  await frame.getByRole('button', { name: 'Find a shirt under $65.' }).click()
+  await expect(frame.getByRole('link', { name: 'Oat Linen Shirt' })).toBeVisible()
+  await expect(frame.getByRole('link', { name: 'Chocolate Layer Cake' })).toHaveCount(0)
+  await frame.getByRole('textbox', { name: 'Message' }).press('Escape')
+  await expect(launcher).toBeFocused()
+})
+
+test('tenant frame policy excludes other storefronts', async ({ request }) => {
+  const bakery = await request.get('http://localhost:5175/?business=little-bakery')
+  expect(bakery.headers()['content-security-policy']).toBe('frame-ancestors http://localhost:5173')
+  const missing = await request.get('http://localhost:5175/?business=unknown-business')
+  expect(missing.headers()['content-security-policy']).toBe("frame-ancestors 'none'")
+})

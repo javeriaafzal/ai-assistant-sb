@@ -1,0 +1,114 @@
+{
+  "public_id": "little-bakery",
+  "config": {
+    "name": "The Little Bakery",
+    "support_enabled": true,
+    "agent_name": "Bakery Assistant",
+    "welcome": "Hi! I can help you choose a bake or answer questions about pickup and ingredients.",
+    "brand_color": "#773c32",
+    "suggested_questions": [
+      "I need a cake for 15 people under $80.",
+      "When can I pick up my order?",
+      "What are your hours?"
+    ],
+    "contact": "hello@little-bakery.example",
+    "hours": "Tuesday–Saturday, 9 am–5 pm",
+    "allowed_origins": [
+      "http://localhost:5173"
+    ],
+    "enabled_tools": [
+      "search_products",
+      "get_product_details",
+      "search_knowledge_base",
+      "get_business_info"
+    ]
+  },
+  "products": [
+    {
+      "id": "chocolate-layer",
+      "name": "Chocolate Layer Cake",
+      "category": "cake",
+      "price_minor": 7200,
+      "attributes": {
+        "servings": 16,
+        "flavour": "chocolate"
+      },
+      "ingredients": [
+        "Wheat flour",
+        "Eggs",
+        "Milk",
+        "Cocoa",
+        "Sugar"
+      ],
+      "url": "http://localhost:5173/#chocolate-layer"
+    },
+    {
+      "id": "lemon-celebration",
+      "name": "Lemon Celebration Cake",
+      "category": "cake",
+      "price_minor": 7600,
+      "attributes": {
+        "servings": 18,
+        "flavour": "lemon"
+      },
+      "ingredients": [
+        "Wheat flour",
+        "Eggs",
+        "Butter",
+        "Lemon",
+        "Sugar"
+      ],
+      "cross_contact": "Made on equipment shared with wheat, eggs and dairy.",
+      "url": "http://localhost:5173/#lemon-celebration"
+    },
+    {
+      "id": "vanilla-mini",
+      "name": "Vanilla Mini Cake",
+      "category": "cake",
+      "price_minor": 4200,
+      "attributes": {
+        "servings": 8,
+        "flavour": "vanilla"
+      },
+      "ingredients": [
+        "Wheat flour",
+        "Eggs",
+        "Butter",
+        "Vanilla",
+        "Sugar"
+      ],
+      "url": "http://localhost:5173/#vanilla-mini"
+    },
+    {
+      "id": "almond-croissant",
+      "name": "Almond Croissant",
+      "category": "pastry",
+      "price_minor": 575,
+      "attributes": {
+        "servings": 1,
+        "flavour": "almond"
+      },
+      "ingredients": [
+        "Wheat flour",
+        "Butter",
+        "Almonds",
+        "Sugar"
+      ],
+      "url": "http://localhost:5173/#almond-croissant"
+    }
+  ],
+  "knowledge": [
+    {
+      "label": "Pickup FAQ",
+      "content": "Pickup is at the bakery counter Tuesday through Saturday, 9 am to 5 pm. Bring your confirmation when you collect your order."
+    },
+    {
+      "label": "Cake lead-time policy",
+      "content": "Celebration cakes require at least 48 hours of advance notice. Contact the bakery to discuss your preferred pickup date."
+    },
+    {
+      "label": "Ingredient and cross-contact policy",
+      "content": "The bakery uses shared equipment. Contact the bakery directly if you need ingredient or cross-contact information for a food allergy."
+    }
+  ]
+}

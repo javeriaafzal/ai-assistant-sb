@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Independent demo website</title>
+  <style>
+    body { max-width: 42rem; padding: 2rem 1rem; margin: auto; background: #eef4ed; color: #203630; font: 1rem system-ui; }
+    label { display: block; } textarea { box-sizing: border-box; min-height: 8rem; width: 100%; font: inherit; }
+    button { padding: .6rem .9rem; background: #204c3a; color: white; border: none; border-radius: .3rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Independent demo website</h1>
+    <p>Register this website's origin in the owner portal, then paste the published snippet.</p>
+    <form id="install"><label for="embed">Embed snippet</label><textarea id="embed" required></textarea>
+      <button>Install widget</button>
+    </form>
+    <p role="status" id="result"></p>
+  </main>
+  <script type="module" src="/embed.js"></script>
+</body>
+</html>

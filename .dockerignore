@@ -1,0 +1,8 @@
+.env
+.git
+node_modules
+**/__pycache__
+**/.pytest_cache
+test-results
+playwright-report
+*.dump

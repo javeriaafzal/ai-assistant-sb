@@ -1,0 +1,60 @@
+{
+  "config": {
+    "enabled_tools": ["check_inventory", "get_product_options", "add_to_cart", "update_cart_item", "remove_from_cart", "get_cart_summary", "get_pickup_slots", "select_pickup_slot", "prepare_checkout", "get_order_status"],
+    "enabled": true,
+    "timezone": "America/Toronto"
+  },
+  "inventory": [
+    {
+      "sku": "linen-shirt",
+      "quantity": 10,
+      "options": [
+        {
+          "key": "size",
+          "label": "Size",
+          "kind": "choice",
+          "required": true,
+          "choices": {
+            "Small": 0,
+            "Medium": 0,
+            "Large": 0
+          }
+        }
+      ]
+    },
+    {
+      "sku": "canvas-jacket",
+      "quantity": 4
+    },
+    {
+      "sku": "ink-linen-shirt",
+      "quantity": 7,
+      "options": [
+        {
+          "key": "size",
+          "label": "Size",
+          "kind": "choice",
+          "required": true,
+          "choices": {
+            "Small": 0,
+            "Medium": 0,
+            "Large": 0
+          }
+        }
+      ]
+    }
+  ],
+  "pickup": [
+    {
+      "weekdays": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "local_hour": 13,
+      "capacity": 5
+    }
+  ]
+}

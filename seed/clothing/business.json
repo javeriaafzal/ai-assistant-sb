@@ -1,0 +1,72 @@
+{
+  "public_id": "cedar-cloth",
+  "config": {
+    "name": "Cedar & Cloth",
+    "agent_name": "Cedar Style Assistant",
+    "welcome": "Hi! I can help with the collection, materials or returns.",
+    "brand_color": "#425e53",
+    "suggested_questions": [
+      "Find a shirt under $65.",
+      "What is your return policy?"
+    ],
+    "contact": "hello@cedar-cloth.example",
+    "hours": "Wednesday–Sunday, 11 am–6 pm",
+    "allowed_origins": [
+      "http://localhost:5174"
+    ],
+    "enabled_tools": [
+      "search_products",
+      "get_product_details",
+      "search_knowledge_base",
+      "get_business_info"
+    ]
+  },
+  "products": [
+    {
+      "id": "linen-shirt",
+      "name": "Oat Linen Shirt",
+      "category": "shirt",
+      "price_minor": 5900,
+      "attributes": {
+        "material": "linen",
+        "colour": "oat"
+      },
+      "url": "http://localhost:5174/#linen-shirt"
+    },
+    {
+      "id": "canvas-jacket",
+      "name": "Field Canvas Jacket",
+      "category": "jacket",
+      "price_minor": 9900,
+      "attributes": {
+        "material": "cotton",
+        "colour": "olive"
+      },
+      "url": "http://localhost:5174/#canvas-jacket"
+    }
+  ],
+  "knowledge": [
+    {
+      "label": "Return policy",
+      "content": "Returns are accepted within 14 days for unworn garments with tags and proof of purchase."
+    },
+    {
+      "label": "Care FAQ",
+      "content": "Machine wash linen garments in cold water and hang to dry. Follow the garment care label."
+    }
+  ],
+  "variants": [
+    {
+      "id": "ink-linen-shirt",
+      "product_id": "linen-shirt",
+      "name": "Ink Linen Shirt",
+      "category": "shirt",
+      "price_minor": 6900,
+      "attributes": {
+        "material": "linen",
+        "colour": "ink"
+      },
+      "url": "http://localhost:5174/#ink-linen-shirt"
+    }
+  ]
+}

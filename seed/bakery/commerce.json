@@ -1,0 +1,58 @@
+{
+  "config": {
+    "enabled_tools": ["check_inventory", "get_product_options", "add_to_cart", "update_cart_item", "remove_from_cart", "get_cart_summary", "get_pickup_slots", "select_pickup_slot", "prepare_checkout", "get_order_status"],
+    "enabled": true,
+    "timezone": "America/Toronto"
+  },
+  "inventory": [
+    {
+      "sku": "chocolate-layer",
+      "quantity": 8,
+      "options": [
+        {
+          "key": "inscription",
+          "label": "Inscription",
+          "kind": "text",
+          "max_length": 35,
+          "surcharge_minor": 300
+        }
+      ]
+    },
+    {
+      "sku": "lemon-celebration",
+      "quantity": 4
+    },
+    {
+      "sku": "vanilla-mini",
+      "quantity": 5
+    },
+    {
+      "sku": "almond-croissant",
+      "quantity": 12
+    }
+  ],
+  "pickup": [
+    {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "local_hour": 11,
+      "capacity": 4
+    },
+    {
+      "weekdays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "local_hour": 15,
+      "capacity": 3
+    }
+  ]
+}

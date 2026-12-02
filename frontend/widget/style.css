@@ -1,0 +1,33 @@
+@import "tailwindcss";
+:root { font: 15px system-ui, sans-serif; color: #202523; }
+body { margin: 0; }
+button, a, input { outline-offset: 3px; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid #175888; }
+button { cursor: pointer; }
+button:disabled { opacity: .65; cursor: default; }
+.launcher { position: absolute; right: 4px; bottom: 4px; background: #243b33; color: #fff; padding: 12px 18px; border-radius: 999px; box-shadow: 0 2px 8px #0004; }
+.panel { height: 100dvh; border: 1px solid #d5dcd6; background: #fff; border-radius: 16px; overflow: hidden; }
+header { padding: 14px 17px; border-top: 5px solid #243b33; border-bottom: 1px solid #e5eae6; display: flex; justify-content: space-between; align-items: center; }
+header button { font-size: 24px; padding: 0 8px; }
+small { display: block; color: #4b5850; }
+.messages { flex: 1; min-height: 0; overflow-y: auto; padding: 14px; }
+.bubble { background: #eef3ef; border-radius: 12px; padding: 10px 12px; margin: 0 0 10px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.customer { background: #243b33; color: white; margin-left: 22px; }
+.card { display: flex; gap: 4px 12px; flex-wrap: wrap; justify-content: space-between; border: 1px solid #d5dcd6; border-radius: 8px; padding: 8px 10px; margin-bottom: 6px; }
+.card a, .failure button { text-decoration: underline; }
+.sources, .failure { padding: 4px 14px 8px; }
+.failure { color: #8c2525; }
+.suggestions { display: flex; gap: 6px; flex-wrap: wrap; padding: 8px 14px; }
+.suggestions button { border: 1px solid #abb8af; border-radius: 15px; padding: 3px 8px; font-size: .85rem; text-align: left; }
+.compose { gap: 7px; padding: 12px; border-top: 1px solid #e5eae6; }
+.compose input { flex: 1; min-width: 0; border: 1px solid #abb8af; border-radius: 8px; padding: 8px; }
+.compose button { border-radius: 8px; color: white; background: #243b33; padding: 8px 13px; }
+.commerce-nav { display: flex; gap: 8px; padding: 6px 12px; border-bottom: 1px solid #ddd; }
+.commerce button, .commerce-nav button { padding: 5px 9px; border: 1px solid #777; border-radius: 5px; }
+.commerce-nav button[aria-pressed="true"] { background: #243b33; color: white; }
+.commerce section { display: grid; gap: 6px; border-bottom: 1px solid #ddd; padding: 8px 0; }
+.commerce label { display: grid; gap: 3px; margin: 4px 0; }
+.commerce input, .commerce select { width: 100%; padding: 4px; border: 1px solid #777; border-radius: 4px; }
+.commerce-price div { display: flex; justify-content: space-between; }
+.commerce-line { margin: 3px 0; }
+.commerce input[type="checkbox"] { width: auto; justify-self: start; }

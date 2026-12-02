@@ -1,0 +1,58 @@
+:root { font: 16px system-ui, sans-serif; color: #20362d; background: #f3f5ef; }
+body { margin: 0; }
+main { max-width: 76rem; margin: auto; padding: 2rem clamp(1rem, 4vw, 3rem) 4rem; }
+.portal-header { padding-bottom: 1rem; border-bottom: 1px solid #d8dfd5; }
+h1 { font: 500 clamp(2rem, 5vw, 3rem)/1.1 Georgia, serif; margin: 0; letter-spacing: -.025em; }
+h2, h3, h4, p { margin: 0; }
+p { line-height: 1.55; }
+section, .create-business { margin: 0; padding: clamp(1rem, 3vw, 1.6rem); background: #fff; border: 1px solid #d8dfd5; border-radius: .85rem; display: grid; gap: .9rem; min-width: 0; }
+.sign-in, .empty-workspace, .create-business { margin-top: 1rem; }
+.sign-in { max-width: 27rem; }
+.sign-in form, section form { display: grid; gap: .85rem; }
+.business-bar { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; padding-top: 1rem; }
+.business-picker { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.business-picker span { font-weight: 650; margin-right: .25rem; }
+.business-picker button, .secondary { background: #fff; color: #244336; border: 1px solid #aebfb3; }
+.business-picker button[aria-pressed="true"] { background: #dceade; border-color: #749985; font-weight: 650; }
+.create-business { display: block; }
+.create-business summary { cursor: pointer; font-weight: 650; }
+.create-business form { margin-top: 1rem; }
+.workspace { display: grid; grid-template-columns: minmax(13rem, 16rem) minmax(0, 1fr); gap: 1.35rem; margin-top: 1.4rem; align-items: start; }
+.workspace-nav { padding: 1rem; background: #e8eee5; border-radius: .85rem; display: grid; gap: 1.1rem; }
+.workspace-nav > div { display: grid; gap: .3rem; }
+.workspace-nav h2 { font-size: .78rem; color: #455b4f; margin: .15rem .6rem .25rem; }
+.workspace-nav button { text-align: left; color: #244336; background: transparent; border-color: transparent; }
+.workspace-nav button[aria-pressed="true"] { color: #fff; background: #294638; font-weight: 650; }
+.workspace-nav button:hover:not([aria-pressed="true"]) { background: #dbe6da; }
+.workspace-content > div:not([hidden]) { display: grid; gap: .9rem; }
+.field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: .85rem 1.2rem; }
+label { display: grid; gap: .35rem; min-width: 0; }
+label:has(input[type="checkbox"]) { display: flex; align-items: center; }
+input, textarea, select { font: inherit; padding: .6rem; border: 1px solid #869c8c; border-radius: .4rem; min-width: 0; }
+input[type="color"] { width: 4rem; padding: .2rem; }
+fieldset { min-width: 0; border: 1px solid #d8dfd5; border-radius: .4rem; }
+button { font: inherit; color: #fff; background: #294638; border: 1px solid transparent; border-radius: .45rem; padding: .55rem .8rem; cursor: pointer; width: fit-content; }
+button:disabled { opacity: .6; cursor: default; }
+:focus-visible { outline: 3px solid #577c66; outline-offset: 3px; }
+.actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+textarea { min-height: 5rem; width: 100%; box-sizing: border-box; }
+[role="alert"], [role="status"] { margin: .6rem 0; }
+[role="alert"] { color: #8d2222; }
+.preview { border: 1px solid #cbd5c8; border-top: 5px solid; border-radius: .55rem; padding: 1rem; display: grid; gap: .6rem; }
+.preview ul { margin: 0; padding-left: 1.25rem; }
+article, .business-chat section { border: 1px solid #dce4da; border-radius: .55rem; padding: .85rem; display: grid; gap: .55rem; }
+.business-chat { display: grid; gap: .8rem; }
+.business-record { display: grid; gap: .4rem; margin: .35rem 0; padding: .6rem; background: #f4f6ef; }
+.business-record > div { display: grid; grid-template-columns: minmax(6rem, 1fr) 2fr; gap: .5rem; overflow-wrap: anywhere; }
+.business-record dd { margin: 0; }
+pre { overflow-wrap: anywhere; margin: 0; }
+@media (max-width: 700px) {
+  .workspace { grid-template-columns: 1fr; }
+  .workspace-nav { grid-template-columns: 1fr 1fr; }
+  .field-grid { grid-template-columns: 1fr; }
+  .business-bar { gap: .5rem; }
+}
+.advanced-settings { border: 1px solid #d8dfd5; border-radius: .55rem; padding: .8rem 1rem; }
+.advanced-settings summary { cursor: pointer; font-weight: 650; }
+.advanced-settings .field-grid { margin-top: .8rem; }
+.business-picker .business-id { display: block; margin-top: .15rem; font-size: .75rem; overflow-wrap: anywhere; }
